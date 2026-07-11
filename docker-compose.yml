@@ -1,0 +1,12 @@
+services:
+  crous-bot:
+    build: .
+    container_name: crous-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+      - ./screenshots:/app/screenshots
+    shm_size: "1gb"

@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Données générées par le bot
+data/
+logs/
+screenshots/
+
+# Playwright
+node_modules/
